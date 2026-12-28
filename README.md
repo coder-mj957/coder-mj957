@@ -3,13 +3,11 @@
 
 - 🌱 I’m currently learning **Database Management Systems**
 
-- 👨‍💻 All of my projects are available at [sample link](sample link)
+- 👨‍💻 All of my projects are available at https://github.com/coder-mj957
 
 - 📫 How to reach me **manish.mj1509@gmail.com**
 
-- 📄 Know about my experiences [sample link](sample link)
-
-- ⚡ Fun fact **add something you like**
+- 📄 Know about my experiences https://www.linkedin.com/in/manish-jaiswal1509/
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
