@@ -55,7 +55,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=coder-mj957&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  
   <img src="https://streak-stats.demolab.com?user=coder-mj957&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
